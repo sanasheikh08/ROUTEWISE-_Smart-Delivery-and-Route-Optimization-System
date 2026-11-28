@@ -1,5 +1,11 @@
 # RouteWise – Smart Delivery and Route Optimization System
+**Course:** CL2001 – Data Structures Lab  
 
+## Team Members
+- 25F-0689
+- 25F-0779
+- 25F-0530
+- 
 ## About the Project
 RouteWise is a console-based C++ program for managing a courier delivery system. It handles customers, parcels, delivery requests, and routes between city locations.
 
